@@ -1,0 +1,3 @@
+# Données de santé : ne jamais pousser sur GitHub
+journal/*
+!journal/modele.md
